@@ -20,6 +20,11 @@
   fixed player-hidden-behind-tree and clipped-hint issues; retook 3 shots.
 - 2026-12-01 ~21:17 WAT: live-play smoke test passed (walk, gather, 0 JS
   errors); phone render verified; main.ts byte-identical across two runs.
-- 2026-12-01 ~21:2x WAT: kit pre-submit check run; local commit made.
+- 2026-12-01 ~21:2x WAT: kit pre-submit check run on b10204e: 4 passed, 1 failed
+  (transcripts_present — expected before submission; transcripts are bundled
+  at submit time from the top-level session), 15 skipped, 5 at-submission
+  (repo_public, repo_owner, repo_created_after_open, commit_in_repo,
+  duplicate_snapshot — resolved at repo/push/submit time). No other failures.
+  Local commit b10204e made. Dev server stopped after verification.
   No repo created, nothing pushed, nothing submitted — each needs the user's
-  separate approval.
+  separate approval. Deadline Tue 2026-12-01 23:00 WAT (~1.5h left).
